@@ -1,0 +1,7 @@
+Customer_Segment,Total_Customers,Avg_Recency_Days,Avg_Orders,Avg_Spend_Per_Customer,Total_Segment_Revenue,Revenue_Share_Pct
+Champions,938,12.5,11.5,6097.3,5719264.91,64.76
+Loyal Customers,1052,33.7,3.8,1311.51,1379705.16,15.62
+At-Risk (Needs Win-Back),596,140.5,4.1,1669.02,994735.95,11.26
+Lost / Dormant,1130,208.7,1.2,431.96,488109.41,5.53
+Needs Attention,328,53.5,1.2,462.99,151859.11,1.72
+New / High Potential,268,16.9,1.1,366.9,98328.72,1.11
